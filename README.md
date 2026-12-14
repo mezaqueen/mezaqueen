@@ -1,16 +1,21 @@
-## Hi there 👋
+# Salut, moi c'est mezaqueen 👋
 
-<!--
-**mezaqueen/mezaqueen** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Bienvenue sur mon GitHub.
 
-Here are some ideas to get you started:
+## À propos
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Je construis, j'apprends et je partage mes projets ici, étape par étape.
+
+## En ce moment
+
+- 🛠️ Mise en place de mon espace GitHub
+- 🌱 Apprentissage et expérimentation
+- ✨ Nouveaux projets à venir
+
+## Me retrouver
+
+- GitHub : [@mezaqueen](https://github.com/mezaqueen)
+
+---
+
+*Profil en cours de construction — la suite arrive bientôt.*
