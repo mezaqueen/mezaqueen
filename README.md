@@ -15,6 +15,8 @@ Je construis, j'apprends et je partage mes projets ici, étape par étape.
 ## Me retrouver
 
 - GitHub : [@mezaqueen](https://github.com/mezaqueen)
+- Instagram : [@amira.sabrat](https://www.instagram.com/amira.sabrat)
+- Threads : [@amira.sabrat](https://www.threads.net/@amira.sabrat)
 
 ---
 
